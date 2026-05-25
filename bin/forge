@@ -1,0 +1,4 @@
+#!/bin/sh
+if [ "$1" = "config" ]; then
+    echo "{\"src\": \"src\", \"test\": \"test\", \"out\": \"out\", \"libs\": [\"lib\"], \"cache_path\": \"cache\"}"
+fi
