@@ -1,0 +1,6 @@
+#!/bin/sh
+if [ "$1" = "config" ]; then
+  echo "{\"src\":\"src\",\"cache_path\":\"cache\",\"test\":\"test/forge\",\"libs\":[\"lib\"]}"
+else
+  exit 0
+fi
